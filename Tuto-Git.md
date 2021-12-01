@@ -40,7 +40,7 @@ Vous pouvez alors faire toutes les modifications que vous souhaitez dans les fic
 
 Une fois faîtes, il faut les ajouter, et les déclarer.
 
-* `git status` vous permet de comparer l'état actuel de vos fichiers avec le dernier état de la branche connu par Git, autrement dit cette commande vous montrera tous les fichiers que vous avez modifié de puis votre dernière déclaration.
+* `git status` vous permet de comparer l'état actuel de vos fichiers avec le dernier état de la branche connu par Git, autrement dit cette commande vous montrera tous les fichiers que vous avez modifiés depuis votre dernière déclaration.
 
 Pour chaque fichier que vous voulez mettre à jour dans Git, faîtes : 
 
