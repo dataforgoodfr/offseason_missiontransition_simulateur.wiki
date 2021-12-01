@@ -32,7 +32,7 @@ Pour éviter de casser les branche principale, les modifications doivent toujour
 
 Par exemple `git checkout -b sirene` va créer une nouvelle branche appelée `sirene`
 
-Une fois la commande exécutée, la branchée est crée et Git vous place automatiquement dessus en local.
+Une fois la commande exécutée, la branche est crée et Git vous place automatiquement dessus en local.
 
 ### Add/Commit
 
