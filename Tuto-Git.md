@@ -69,7 +69,7 @@ Il est possible de faire un pull request directement dans GitHub, une fois que l
 
 ### Récupération des modifications
 
-Si des modifications ont eu lieu sur d'autres machines, et on été poussées sur le dépôt distant, il faut que vous les récupériez sur votre dépôt local, et ce n'est pas automatique. Pour se faire, il faut se place dans la branche concernée : 
+Si des modifications ont eu lieu sur d'autres machines, et ont été poussées sur le dépôt distant, il faut que vous les récupériez sur votre dépôt local, et ce n'est pas automatique. Pour se faire, il faut se place dans la branche concernée : 
 
 1. Si elle existe déjà dans le dépôt local :
 `git checkout <nom de la branche>`
