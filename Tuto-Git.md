@@ -24,7 +24,7 @@ Git est un logiciel de gestion de version, lorsque vous effectuerez des modifica
 
 ### Branches
 
-Le projet est composé d'une branche principale (appelée `main`, ou `master`), et de branches secondaires. Les branches secondaires ressemblent toutes à `main`, modulo quelques modifications. Chaque nouvelle branche représente une novuvelle fonctionnalité, et une fois qu'elle a été validée, elle peut être fusionnée avec la branche principale.
+Le projet est composé d'une branche principale (appelée `main`, ou `master`), et de branches secondaires. Les branches secondaires ressemblent toutes à `main`, modulo quelques modifications. Chaque nouvelle branche représente une novuvelle fonctionnalité, et une fois qu'elle a été validée, elle doit être fusionnée avec la branche principale, puis supprimée.
 
 Pour éviter de casser les branche principale, les modifications doivent toujours être faites sur une branche secondaire dans un premier temps. Pour cela, il faut en créer une : 
 
