@@ -20,7 +20,7 @@ C'est bon ! Vous avez une version local du dépôt, et cette version est reliée
 
 ## Utilisation
 
-Git est un logiciel de gestion de version, lorsque vous effectuerez des modifications sur les fichiers du dépôt, il faudra les intégrer dans le logiciel (1), les déclarer avec un message (2), et les pousser (3) sur le dépôt distant pour qu'ils apparaissent dans GitHub.
+Git est un logiciel de gestion de version, lorsque vous effectuerez des modifications sur les fichiers du dépôt, il faudra les intégrer dans le logiciel (1), les déclarer avec un message (2), et les pousser (3) sur le dépôt distant pour qu'elles apparaissent dans GitHub.
 
 ### Branches
 
