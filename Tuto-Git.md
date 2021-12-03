@@ -14,7 +14,7 @@ Il faut cloner le dépôt distant du projet sur votre ordinateur :
 
 1. Ouvrir un terminal et se rendre dans le dossier voulu
 2. Executer `git clone git@github.com:dataforgoodfr/offseason_missiontransition_simulateur.git`
-3. Entrer dans le dossier créé `cd offseason_missiontransition_simulateur`
+3. Entrer dans le dossier créé : `cd offseason_missiontransition_simulateur`
 
 C'est bon ! Vous avez une version local du dépôt, et cette version est reliée au dépôt distant.
 
